@@ -55,7 +55,6 @@
     padding: 19px 30px;
     width: 430px;
     border-radius: 12px;
-
 }
 .container-img-comment span{
     display: block;
@@ -112,5 +111,77 @@ ul{
     text-align: center;
     padding: 30px;
     color: #fff;
+}
+.container-img-comments{
+    position: absolute;
+    top: 500px;
+    left: 36px;
+    background: #ffffffd6;
+    padding: 19px 30px;
+    width: 430px;
+    border-radius: 12px;
+}
+.container-img-comments span{
+    display: block;
+    font-size: 26px;
+    font-weight: 600;
+    color: black;
+    margin-bottom: 2px;
+}
+.container-img-comments p {
+    line-height: 1.5;
+    font-size: 18px;
+    width: 370px;
+    color: rgba(0, 0, 0, 0.747);
+}
+.container-body-giatri{
+    text-align: center;
+    background: #FFFBEB;
+    padding: 60px;
+}
+.container-body-giatri h2{
+    margin-bottom: 2rem;
+}
+.container-bodys{
+    background: #FFF7ED;
+    text-align: center;
+    
+}
+.container-bodys h2{
+    text-align: center;
+    font-size: 33px ;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    padding-top: 50px;
+}
+
+.container-body-doctors{
+    display: inline-block;
+    background: #fff;
+    padding: 36px;
+    text-align: center;
+    border-radius: 13px;
+    margin: 13px;
+    box-shadow: 3px 6px 19px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+.container-body-doctors h3{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    font-weight:900 ;
+}
+.container-body-doctors:hover{
+    background: #fae6986c;
+    transform:translateY(-16px);
+}
+
+.container-body-doctors img{
+    display: inline-block;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    text-align: center;
+    border-radius: 100%;
+    overflow: hidden;
 }
 
